@@ -1,0 +1,1 @@
+Add the setting for this repo
