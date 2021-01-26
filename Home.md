@@ -8,10 +8,13 @@ Welcome to the acebook-JAANIS wiki!
 * Ian
 * Sarah
 
-## Sprint Schedule
+## Daily Schedule
 * Stand-up: 9:00
 * Lunch Break: 12.30 - 14.00
 * Retro: 16.30
+
+## Team Rules
+* Rotating leadership each day 
 
 ## Day 2: Tuesday January 26
 * Tickets planned
