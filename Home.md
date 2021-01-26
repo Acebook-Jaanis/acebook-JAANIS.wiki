@@ -16,6 +16,11 @@ Welcome to the acebook-JAANIS wiki!
 ## Team Rules
 * Rotating leadership each day 
 
+## Day 1: Monday January 25
+* The team went through the Rails documentation to get an understanding of the basic Rails features
+* We set up Trello board to organise tickets 
+* We've agreed on the ceremonies: daily stand-ups, retros
+
 ## Day 2: Tuesday January 26
 * Tickets planned
 1. Implementing CI/CD
