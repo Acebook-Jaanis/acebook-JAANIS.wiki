@@ -15,6 +15,7 @@ Welcome to the acebook-JAANIS wiki!
 
 ## Team Rules
 * Rotating leadership each day 
+* Ticket Estimation: T-shirt sizing approach
 
 ## Day 1: Monday January 25
 * The team went through the Rails documentation to get an understanding of the basic Rails features
